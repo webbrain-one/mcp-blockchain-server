@@ -1,3 +1,5 @@
+
+
 # MCP Blockchain Server
 
 An [MCP](https://modelcontextprotocol.io) server that lets AI assistants **read
@@ -154,7 +156,7 @@ Everything is optional. Copy `.env.example` to `.env` to override defaults.
 | `MCP_TRANSPORT` | `stdio` | `stdio` for local clients, or `http` to serve MCP over Streamable HTTP at `/mcp`. |
 | `PORT` | `3000` | Port for the signing web server (and the `/mcp` endpoint in http mode). |
 | `HOST` | `127.0.0.1` | Interface to bind (localhost only by default). Set `0.0.0.0` to expose remotely. |
-| `PUBLIC_BASE_URL` | `http://localhost:<PORT>` | Base URL used in signing links and the `/mcp` URL (set when hosting remotely). |
+| `PUBLIC_BASE_URL` | `http://localhost:<PORT>` | Base URL used in signing links and the `/mcp` URL (set when hosting remotely; **do not include a trailing slash**). |
 | `DEFAULT_CHAIN_ID` | `11155111` | Default chain (Sepolia testnet). |
 | `LOG_LEVEL` | `info` | `error` \| `warn` \| `info` \| `debug` (logs go to stderr). |
 | `MCP_DATA_DIR` | `~/.mcp-blockchain` | Where pending transactions are stored (file backend). |
